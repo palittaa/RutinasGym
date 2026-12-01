@@ -61,6 +61,16 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);
 
 /* Cabecera con marca MOVA + Mascota */
 .brandbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;background:var(--card);border:3px solid var(--line);border-radius:var(--r,24px);padding:10px 14px;box-shadow:0 5px 0 var(--line)}
+@media(max-width:600px){
+  .brandbar{flex-wrap:wrap;gap:8px;padding:12px}
+  .brand-left{flex:1 1 100%;justify-content:space-between}
+  .brand-left>div:last-child{flex:1;min-width:0}
+  .brand-left h1{font-size:1.35rem;line-height:1.15;overflow-wrap:anywhere}
+  .brandbar>div:last-child{width:100%;justify-content:space-between;border-top:2px dashed var(--line);padding-top:8px}
+  .mascot-wrap{width:44px;height:44px}
+  .speech{display:block;max-width:none;flex:1;font-size:.78rem}
+  .speech::after{display:none}
+}
 [data-card=flat] .brandbar{box-shadow:none}
 [data-card=soft] .brandbar{border-color:transparent;box-shadow:0 8px 24px rgba(110,65,95,.12)}
 
