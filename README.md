@@ -1,4 +1,4 @@
-# Mis rutinas
+# MOVA
 
 Cuaderno de gimnasio personal para apuntar rutinas, ejercicios y pesos. Sin cuentas ni perfil. Pensado para el móvil y adaptado a ordenador.
 
