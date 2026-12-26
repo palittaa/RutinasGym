@@ -1,70 +1,38 @@
-# 🎀 Mi Gym Cute
+# Mis rutinas
 
-Una pequeña aplicación web para organizar tus entrenamientos de gimnasio de una forma visual, sencilla y totalmente personalizable. 💗
+Cuaderno de gimnasio personal para apuntar rutinas, ejercicios y pesos. Sin cuentas ni perfil. Pensado para el móvil y adaptado a ordenador.
 
-Mi Gym Cute permite llevar un seguimiento de tus ejercicios, crear rutinas y registrar tu progreso desde una interfaz diseñada para hacer que organizar tus entrenamientos sea mucho más divertido.
+## Funciones
 
-## ✨ Características principales
+- **Rutinas:** incluye 5 días ya preparados. Puedes crear y borrar rutinas, añadir o quitar ejercicios y apuntar pesos.
+- **Ejercicios:** agrupados por músculo. Puedes añadir los tuyos y borrarlos.
+- **Pesos:** historial de cada ejercicio, con peso, repeticiones y fecha.
+- **Colores:** color principal, modo automático, claro u oscuro y copia de seguridad.
 
-- 📅 **Calendario de entrenamientos:** organiza tus sesiones por días y consulta tu actividad mensual.
-- 💪 **Registro de ejercicios:** añade ejercicios, grupos musculares, series y repeticiones.
-- 📋 **Rutinas personalizadas:** crea tus propias rutinas y aplícalas directamente al día seleccionado.
-- 📊 **Seguimiento del progreso:** consulta cuántas veces has realizado cada ejercicio, tu último peso registrado y tu mejor marca.
-- 🎨 **Personalización visual:** cambia colores, tipografías, fondos, mascotas, animaciones y estilos.
-- 📝 **Notas personales:** añade comentarios sobre tus entrenamientos y cómo te has sentido.
-- 💾 **Importación y exportación:** guarda tus datos en archivos JSON y recupéralos cuando quieras.
-- 🔐 **Acceso mediante nombre y PIN:** crea tu perfil y accede a tus registros.
+## Uso
 
-## 🛠️ Tecnologías utilizadas
+Abre `mis-rutinas.html` en el navegador. No necesita instalación ni servidor.
 
-- HTML5
-- CSS3
-- JavaScript
-- LocalStorage
-- SessionStorage
-- Web Crypto API
-- Google Fonts
+### Publicarlo en GitHub Pages
 
-## 🚀 Cómo ejecutar el proyecto
+1. Renombra `mis-rutinas.html` a `index.html`.
+2. Súbelo a un repositorio junto a este README.
+3. En GitHub, entra en **Settings → Pages**, elige la rama `main` y la carpeta raíz, y guarda.
 
-No necesitas instalar dependencias ni configurar ningún servidor.
+### Añadirlo al móvil
 
-1. Descarga o clona este repositorio.
-2. Abre el archivo `gym-cute.html` en tu navegador.
-3. Introduce un nombre y un PIN de entre 4 y 6 números.
-4. ¡Empieza a organizar tus entrenamientos! 🐰
+Abre la página y usa **Añadir a pantalla de inicio** desde el menú del navegador (en iPhone, desde el botón de compartir de Safari).
 
-```bash
-git clone URL_DEL_REPOSITORIO
-```
+## Datos
 
-## 💾 Almacenamiento de datos
+Todo se guarda en el `localStorage` del navegador:
 
-La aplicación utiliza el almacenamiento local del navegador (`LocalStorage`) para guardar los perfiles, las rutinas, los ejercicios, las preferencias y el historial de entrenamientos.
+- El móvil y el ordenador **no se sincronizan**.
+- Si borras los datos del navegador, **se pierden**.
+- Cada dirección web guarda sus datos aparte. Si cambias de sitio, haz una copia antes.
 
-Los datos permanecen guardados en el dispositivo y navegador utilizados. También puedes exportarlos e importarlos mediante archivos JSON.
+Para hacer una copia, ve a **Colores → Generar** y guarda el texto. Para recuperarla, pégalo y pulsa **Restaurar** (sustituye los datos actuales).
 
-**Importante:** borrar los datos del navegador puede provocar la pérdida de la información almacenada. Se recomienda realizar copias de seguridad periódicas.
+## Tecnología
 
-## 🎀 Personalización
-
-La aplicación incluye diferentes temas y opciones visuales:
-
-- Fresa 🍓
-- Lavanda 💜
-- Menta 🌿
-- Cielo ☁️
-- Cereza 🍒
-- Melocotón 🍑
-- Limón 🍋
-- Café ☕
-- Noche 🌙
-- Bosque 🌲
-- Medianoche 🌌
-
-Además, puedes modificar las fuentes, los colores, las formas de las tarjetas, los botones y las animaciones.
-
----
-
-Hecho con 💗 y muchas ganas de entrenar.  
-**Mi Gym Cute © 2026**
+Un solo archivo con HTML, CSS y JavaScript, sin librerías. Las fuentes (Fredoka y Nunito) se cargan desde Google Fonts.
